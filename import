@@ -1,0 +1,9 @@
+# Install all the packages you need
+pip install langchain-google-genai requests langchain langchain-community
+# Save all current dependencies
+pip freeze > requirements.txt
+
+# Next time, restore everything in one shot
+pip install -r requirements.txt
+
+
